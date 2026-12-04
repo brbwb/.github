@@ -1,12 +1,34 @@
-## Hi there 👋
+<div align="center">
 
-<!--
+<img src="https://raw.githubusercontent.com/brbwb/.github/main/assets/brbwb-dark-transparent.png#gh-dark-mode-only" alt="brbwb" width="180">
+<img src="https://raw.githubusercontent.com/brbwb/.github/main/assets/brbwb-light-transparent.png#gh-light-mode-only" alt="brbwb" width="180">
 
-**Here are some ideas to get you started:**
+</div>
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+<img src="https://raw.githubusercontent.com/brbwb/.github/main/assets/wubby.svg" alt="Wubby, a small ghost-octopus with too many projects" width="36" align="middle">
+<h3>To answer every brb with a wb. &nbsp;<br><sub>Nothing you begin is lost.</sub></h3>
+
+---
+
+When a player has to step away mid-game, they type **`brb` — be right back.** <br>
+Their character sits idle; the party keeps playing but holds their place.
+
+When they return and type *back*, everyone answers: **`wb` — welcome back.** <br>
+Nobody asks where they went. The game picks up where it left off.
+
+> [!NOTE]
+> **brbwb is a studio built on that exchange.** <br>
+> You say `brb`; we're the party that keeps your seat warm and says `wb`.
+
+And the one who comes back is never quite the one who left. <br>
+Well-fed after dinner 🍲. Refreshed after a breather 🌳. Wiser after a season ☀️, steadier after the years 💪. <br>
+**Time away isn't a gap in the work; it's where you *grow*.**
+
+Nothing you begin is lost here. <br>
+The half-finished sweater 🧶, the game you paused 🎮, the idea you set down long ago 💡: we hold them while you're away. <br>
+When you return, you can bring *everything you've become* back to what you began.
+
+---
+
+> Stepping away is part of making things. **brb.**<br>
+> Coming back is where they grow. **wb.**
