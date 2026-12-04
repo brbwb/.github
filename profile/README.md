@@ -1,9 +1,15 @@
-<div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="./assets/brbwb-dark-transparent.png"> <img src="./assets/brbwb-light-transparent.png" alt="brbwb" width="320"> </picture>
+<div align="center">
+
+![brbwb](https://raw.githubusercontent.com/brbwb/.github/main/assets/brbwb-dark-transparent.png#gh-dark-mode-only)
+![brbwb](https://raw.githubusercontent.com/brbwb/.github/main/assets/brbwb-light-transparent.png#gh-light-mode-only)
+
 To answer every brb with a wb.
 
 Nothing you begin is lost.
 
-<img src="./assets/wubby.svg" alt="Wubby, a small ghost-octopus with too many projects" width="140"> </div>
+![Wubby, a small ghost-octopus with too many projects](https://raw.githubusercontent.com/brbwb/.github/main/assets/wubby.svg)
+
+</div>
 
 When a player has to step away mid-game, they type brb — be right back. Their character sits idle; the party keeps playing but holds their place. When they return and type back, everyone answers: wb — welcome back. Nobody asks where they went. The game picks up where it left off.
 
