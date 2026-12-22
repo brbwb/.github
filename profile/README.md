@@ -1,7 +1,7 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/brbwb/.github/main/assets/brbwb-dark-transparent.png#gh-dark-mode-only" alt="brbwb" width="180">
-<img src="https://raw.githubusercontent.com/brbwb/.github/main/assets/brbwb-light-transparent.png#gh-light-mode-only" alt="brbwb" width="180">
+<img src="https://raw.githubusercontent.com/brbwb/.github/main/assets/brbwb-dark-transparent.png#gh-dark-mode-only" alt="brbwb" width="280">
+<img src="https://raw.githubusercontent.com/brbwb/.github/main/assets/brbwb-light-transparent.png#gh-light-mode-only" alt="brbwb" width="280">
 
 </div>
 
