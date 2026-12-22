@@ -5,7 +5,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/brbwb/.github/main/assets/wubby.svg" alt="Wubby, a small ghost-octopus with too many projects" width="36" align="middle">
+<img src="https://raw.githubusercontent.com/brbwb/.github/main/assets/wubby.png" alt="Wubby, a small ghost-octopus with too many projects" width="120" align="middle">
 <h3>To answer every brb with a wb. &nbsp;<br><sub>Nothing you begin is lost.</sub></h3>
 
 ---
